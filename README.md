@@ -1,4 +1,4 @@
-# [`neighbors`](https://owncloud.gwdg.de/index.php/s/QC2FBA88HMHuiTB)
+# [`neighbors`](https://evolbio.files.academiccloud.de/s/xTY3kBmo8NysgJ2)
 ## Description
 Identify target and neighbor genomes for marker discovery from whole
 genome sequences. For an example application to over 100 bacterial

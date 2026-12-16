@@ -17,8 +17,8 @@ neighborsDoc.pdf: neighborsDoc.tex $(SRC1) $(SRC2) db.tex
 	latex neighborsDoc.tex
 	dvipdf -dALLOWPSTRANSPARENCY neighborsDoc
 publish: neighborsDoc.pdf
-	if [ -d ~/WinHome/ownCloud/ ]; then \
-		cp neighborsDoc.pdf ~/WinHome/ownCloud/docs/; \
+	if [ -d ~/WinHome/Nextcloud/ ]; then \
+		cp neighborsDoc.pdf ~/WinHome/Nextcloud/docs/; \
 	fi
 
 clean:
