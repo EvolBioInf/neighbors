@@ -40,7 +40,7 @@
   genome accessions downloaded from the NCBI on 28th April 2025:
 #+end_src
 #+begin_src sh <<db.sh>>=
-  wget owncloud.gwdg.de/index.php/s/sNVcgHAkc1JHVPq/download \
+  wget https://evolbio.files.academiccloud.de/s/nyiHgYEjGY8H4Mp/download \
        -O neidb_280425.tgz
 #+end_src
 #+begin_src latex
