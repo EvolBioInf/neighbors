@@ -1,0 +1,948 @@
+%!PS-Adobe-3.0
+%%Creator: graphviz version 14.1.2 (0)
+%%Title: g
+%%Pages: (atend)
+%%BoundingBox: (atend)
+%%EndComments
+save
+%%BeginProlog
+/DotDict 200 dict def
+DotDict begin
+
+/setupLatin1 {
+mark
+/EncodingVector 256 array def
+ EncodingVector 0
+
+ISOLatin1Encoding 0 255 getinterval putinterval
+EncodingVector 45 /hyphen put
+
+% Set up ISO Latin 1 character encoding
+/starnetISO {
+        dup dup findfont dup length dict begin
+        { 1 index /FID ne { def }{ pop pop } ifelse
+        } forall
+        /Encoding EncodingVector def
+        currentdict end definefont
+} def
+/Times-Roman starnetISO def
+/Times-Italic starnetISO def
+/Times-Bold starnetISO def
+/Times-BoldItalic starnetISO def
+/Helvetica starnetISO def
+/Helvetica-Oblique starnetISO def
+/Helvetica-Bold starnetISO def
+/Helvetica-BoldOblique starnetISO def
+/Courier starnetISO def
+/Courier-Oblique starnetISO def
+/Courier-Bold starnetISO def
+/Courier-BoldOblique starnetISO def
+cleartomark
+} bind def
+
+%%BeginResource: procset graphviz 0 0
+/coord-font-family /Times-Roman def
+/default-font-family /Times-Roman def
+/coordfont coord-font-family findfont 8 scalefont def
+
+/InvScaleFactor 1.0 def
+/set_scale {
+       dup 1 exch div /InvScaleFactor exch def
+       scale
+} bind def
+
+% styles
+/solid { [] 0 setdash } bind def
+/dashed { [9 InvScaleFactor mul dup ] 0 setdash } bind def
+/dotted { [1 InvScaleFactor mul 6 InvScaleFactor mul] 0 setdash } bind def
+/invis {/fill {newpath} def /stroke {newpath} def /show {pop newpath} def} bind def
+/bold { 2 setlinewidth } bind def
+/filled { } bind def
+/unfilled { } bind def
+/rounded { } bind def
+/diagonals { } bind def
+/tapered { } bind def
+
+% hooks for setting color 
+/nodecolor { sethsbcolor } bind def
+/edgecolor { sethsbcolor } bind def
+/graphcolor { sethsbcolor } bind def
+/nopcolor {pop pop pop} bind def
+
+/beginpage {	% i j npages
+	/npages exch def
+	/j exch def
+	/i exch def
+	/str 10 string def
+	npages 1 gt {
+		gsave
+			coordfont setfont
+			0 0 moveto
+			(\() show i str cvs show (,) show j str cvs show (\)) show
+		grestore
+	} if
+} bind def
+
+/set_font {
+	findfont exch
+	scalefont setfont
+} def
+
+% draw text fitted to its expected width
+/alignedtext {			% width text
+	/text exch def
+	/width exch def
+	gsave
+		width 0 gt {
+			[] 0 setdash
+			text stringwidth pop width exch sub text length div 0 text ashow
+		} if
+	grestore
+} def
+
+/boxprim {				% xcorner ycorner xsize ysize
+		4 2 roll
+		moveto
+		2 copy
+		exch 0 rlineto
+		0 exch rlineto
+		pop neg 0 rlineto
+		closepath
+} bind def
+
+/ellipse_path {
+	/ry exch def
+	/rx exch def
+	/y exch def
+	/x exch def
+	matrix currentmatrix
+	newpath
+	x y translate
+	rx ry scale
+	0 0 1 0 360 arc
+	setmatrix
+} bind def
+
+/endpage { showpage } bind def
+/showpage { } def
+
+/layercolorseq
+	[	% layer color sequence - darkest to lightest
+		[0 0 0]
+		[.2 .8 .8]
+		[.4 .8 .8]
+		[.6 .8 .8]
+		[.8 .8 .8]
+	]
+def
+
+/layerlen layercolorseq length def
+
+/setlayer {/maxlayer exch def /curlayer exch def
+	layercolorseq curlayer 1 sub layerlen mod get
+	aload pop sethsbcolor
+	/nodecolor {nopcolor} def
+	/edgecolor {nopcolor} def
+	/graphcolor {nopcolor} def
+} bind def
+
+/onlayer { curlayer ne {invis} if } def
+
+/onlayers {
+	/myupper exch def
+	/mylower exch def
+	curlayer mylower lt
+	curlayer myupper gt
+	or
+	{invis} if
+} def
+
+/curlayer 0 def
+
+%%EndResource
+%%EndProlog
+%%BeginSetup
+14 default-font-family set_font
+% /arrowlength 10 def
+% /arrowwidth 5 def
+
+% make sure pdfmark is harmless for PS-interpreters other than Distiller
+/pdfmark where {pop} {userdict /pdfmark /cleartomark load put} ifelse
+% make '<<' and '>>' safe on PS Level 1 devices
+/languagelevel where {pop languagelevel}{1} ifelse
+2 lt {
+    userdict (<<) cvn ([) cvn load put
+    userdict (>>) cvn ([) cvn load put
+} if
+
+%%EndSetup
+setupLatin1
+%%Page: 1 1
+%%PageBoundingBox: 36 36 952 806
+%%PageOrientation: Portrait
+0 0 1 beginpage
+gsave
+36 36 916 770 boxprim clip newpath
+1 1 set_scale 0 rotate 40 40 translate
+% 1
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+65.407 537.052 65.407 30.052 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+44.032 541.002 moveto 42.75 (genus) alignedtext
+0 0 0 nodecolor
+14 /Times-Roman set_font
+27.157 523.752 moveto 76.5 (0 \(< 0.1%\)) alignedtext
+grestore
+% 2
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+252.375 673.052 65.407 30.052 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+225.375 677.002 moveto 54 (no rank) alignedtext
+0 0 0 nodecolor
+14 /Times-Roman set_font
+214.125 659.752 moveto 76.5 (0 \(< 0.1%\)) alignedtext
+grestore
+% 1->2
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 101.198 562.633 moveto
+131.296 584.763 174.968 616.873 207.466 640.768 curveto
+stroke
+0 0 0 edgecolor
+newpath 205.39 643.586 moveto
+215.52 646.69 lineto
+209.537 637.946 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 205.39 643.586 moveto
+215.52 646.69 lineto
+209.537 637.946 lineto
+closepath stroke
+grestore
+% 4
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+252.375 537.052 85.56 30.052 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+226.125 541.002 moveto 52.5 (species) alignedtext
+0 0 0 nodecolor
+14 /Times-Roman set_font
+199.875 523.752 moveto 105 (20419 \(49.6%\)) alignedtext
+grestore
+% 1->4
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 131.1 537.052 moveto
+138.889 537.052 146.968 537.052 155.086 537.052 curveto
+stroke
+0 0 0 edgecolor
+newpath 155.049 540.552 moveto
+165.049 537.052 lineto
+155.049 533.552 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 155.049 540.552 moveto
+165.049 537.052 lineto
+155.049 533.552 lineto
+closepath stroke
+grestore
+% 5
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+252.375 303.052 81.317 30.052 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+202.875 307.002 moveto 99 (species group) alignedtext
+0 0 0 nodecolor
+14 /Times-Roman set_font
+214.125 289.752 moveto 76.5 (0 \(< 0.1%\)) alignedtext
+grestore
+% 1->5
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 88.719 508.826 moveto
+121.868 466.889 184.197 388.038 221.329 341.062 curveto
+stroke
+0 0 0 edgecolor
+newpath 224.01 343.315 moveto
+227.465 333.299 lineto
+218.518 338.974 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 224.01 343.315 moveto
+227.465 333.299 lineto
+218.518 338.974 lineto
+closepath stroke
+grestore
+% 3
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+473.283 732.052 66.468 30.052 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+447.033 736.002 moveto 52.5 (species) alignedtext
+0 0 0 nodecolor
+14 /Times-Roman set_font
+434.283 718.752 moveto 78 (886 \(2.2%\)) alignedtext
+grestore
+% 2->3
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 309.465 688.169 moveto
+338.46 695.984 374.071 705.582 404.587 713.807 curveto
+stroke
+0 0 0 edgecolor
+newpath 403.55 717.152 moveto
+414.116 716.375 lineto
+405.372 710.393 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 403.55 717.152 moveto
+414.116 716.375 lineto
+405.372 710.393 lineto
+closepath stroke
+grestore
+% 17
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+473.283 654.052 65.407 30.052 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+446.283 658.002 moveto 54 (no rank) alignedtext
+0 0 0 nodecolor
+14 /Times-Roman set_font
+435.033 640.752 moveto 76.5 (0 \(< 0.1%\)) alignedtext
+grestore
+% 4->17
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 291.039 564.164 moveto
+314.253 580.17 345.017 600.148 373.935 615.052 curveto
+385.363 620.942 397.894 626.527 410.071 631.533 curveto
+stroke
+0 0 0 edgecolor
+newpath 408.655 634.736 moveto
+419.239 635.213 lineto
+411.262 628.24 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 408.655 634.736 moveto
+419.239 635.213 lineto
+411.262 628.24 lineto
+closepath stroke
+grestore
+% 19
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+473.283 576.052 72.832 30.052 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+436.908 580.002 moveto 72.75 (serogroup) alignedtext
+0 0 0 nodecolor
+14 /Times-Roman set_font
+429.783 562.752 moveto 87 (1006 \(2.4%\)) alignedtext
+grestore
+% 4->19
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 329.324 550.583 moveto
+350.468 554.35 373.459 558.446 394.696 562.229 curveto
+stroke
+0 0 0 edgecolor
+newpath 394.007 565.662 moveto
+404.466 563.97 lineto
+395.235 558.77 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 394.007 565.662 moveto
+404.466 563.97 lineto
+395.235 558.77 lineto
+closepath stroke
+grestore
+% 23
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+473.283 498.052 66.468 30.052 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+452.283 502.002 moveto 42 (strain) alignedtext
+0 0 0 nodecolor
+14 /Times-Roman set_font
+434.283 484.752 moveto 78 (455 \(1.1%\)) alignedtext
+grestore
+% 4->23
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 329.324 523.521 moveto
+352.142 519.456 377.111 515.008 399.705 510.982 curveto
+stroke
+0 0 0 edgecolor
+newpath 400.211 514.447 moveto
+409.442 509.248 lineto
+398.983 507.556 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 400.211 514.447 moveto
+409.442 509.248 lineto
+398.983 507.556 lineto
+closepath stroke
+grestore
+% 24
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+473.283 420.052 71.771 30.052 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+434.283 424.002 moveto 78 (subspecies) alignedtext
+0 0 0 nodecolor
+14 /Times-Roman set_font
+430.533 406.752 moveto 85.5 (15 \(< 0.1%\)) alignedtext
+grestore
+% 4->24
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 291.039 509.94 moveto
+314.253 493.934 345.017 473.956 373.935 459.052 curveto
+384.56 453.576 396.139 448.364 407.499 443.635 curveto
+stroke
+0 0 0 edgecolor
+newpath 408.489 447.011 moveto
+416.436 440.004 lineto
+405.854 440.526 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 408.489 447.011 moveto
+416.436 440.004 lineto
+405.854 440.526 lineto
+closepath stroke
+grestore
+% 18
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+675.1 654.052 65.407 30.052 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+654.1 658.002 moveto 42 (strain) alignedtext
+0 0 0 nodecolor
+14 /Times-Roman set_font
+636.85 640.752 moveto 76.5 (7 \(< 0.1%\)) alignedtext
+grestore
+% 17->18
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 539.158 654.052 moveto
+557.924 654.052 578.578 654.052 597.965 654.052 curveto
+stroke
+0 0 0 edgecolor
+newpath 597.695 657.552 moveto
+607.695 654.052 lineto
+597.695 650.552 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 597.695 657.552 moveto
+607.695 654.052 lineto
+597.695 650.552 lineto
+closepath stroke
+grestore
+% 20
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+675.1 576.052 66.468 30.052 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+648.1 580.002 moveto 54 (no rank) alignedtext
+0 0 0 nodecolor
+14 /Times-Roman set_font
+636.1 562.752 moveto 78 (147 \(0.4%\)) alignedtext
+grestore
+% 19->20
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 546.421 576.052 moveto
+562.861 576.052 580.391 576.052 597.027 576.052 curveto
+stroke
+0 0 0 edgecolor
+newpath 596.865 579.552 moveto
+606.865 576.052 lineto
+596.865 572.552 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 596.865 579.552 moveto
+606.865 576.052 lineto
+596.865 572.552 lineto
+closepath stroke
+grestore
+% 22
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+675.1 498.052 60.104 30.052 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+654.1 502.002 moveto 42 (strain) alignedtext
+0 0 0 nodecolor
+14 /Times-Roman set_font
+640.6 484.752 moveto 69 (99 \(0.2%\)) alignedtext
+grestore
+% 19->22
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 527.044 555.456 moveto
+554.521 544.731 588.171 531.595 616.345 520.597 curveto
+stroke
+0 0 0 edgecolor
+newpath 617.398 523.943 moveto
+625.441 517.046 lineto
+614.853 517.422 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 617.398 523.943 moveto
+625.441 517.046 lineto
+614.853 517.422 lineto
+closepath stroke
+grestore
+% 21
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+842.975 576.052 60.104 30.052 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+821.975 580.002 moveto 42 (strain) alignedtext
+0 0 0 nodecolor
+14 /Times-Roman set_font
+808.475 562.752 moveto 69 (95 \(0.2%\)) alignedtext
+grestore
+% 20->21
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 741.658 576.052 moveto
+751.356 576.052 761.386 576.052 771.185 576.052 curveto
+stroke
+0 0 0 edgecolor
+newpath 771.034 579.552 moveto
+781.034 576.052 lineto
+771.034 572.552 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 771.034 579.552 moveto
+781.034 576.052 lineto
+771.034 572.552 lineto
+closepath stroke
+grestore
+% 6
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+473.283 342.052 65.407 30.052 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+446.283 346.002 moveto 54 (no rank) alignedtext
+0 0 0 nodecolor
+14 /Times-Roman set_font
+435.033 328.752 moveto 76.5 (0 \(< 0.1%\)) alignedtext
+grestore
+% 5->6
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 326.268 316.038 moveto
+350.212 320.304 376.793 325.04 400.643 329.289 curveto
+stroke
+0 0 0 edgecolor
+newpath 399.799 332.693 moveto
+410.258 331.002 lineto
+401.026 325.802 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 399.799 332.693 moveto
+410.258 331.002 lineto
+401.026 325.802 lineto
+closepath stroke
+grestore
+% 8
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+473.283 264.052 85.56 30.052 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+447.033 268.002 moveto 52.5 (species) alignedtext
+0 0 0 nodecolor
+14 /Times-Roman set_font
+420.783 250.752 moveto 105 (17287 \(42.0%\)) alignedtext
+grestore
+% 5->8
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 326.268 290.066 moveto
+345.087 286.713 365.534 283.07 385.005 279.601 curveto
+stroke
+0 0 0 edgecolor
+newpath 385.615 283.048 moveto
+394.846 277.848 lineto
+384.387 276.156 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 385.615 283.048 moveto
+394.846 277.848 lineto
+384.387 276.156 lineto
+closepath stroke
+grestore
+% 9
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+473.283 108.052 99.349 30.052 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+411.033 112.002 moveto 124.5 (species subgroup) alignedtext
+0 0 0 nodecolor
+14 /Times-Roman set_font
+435.033 94.752 moveto 76.5 (0 \(< 0.1%\)) alignedtext
+grestore
+% 5->9
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 284.739 275.113 moveto
+323.45 240.63 389.353 181.925 431.835 144.082 curveto
+stroke
+0 0 0 edgecolor
+newpath 433.996 146.845 moveto
+439.135 137.58 lineto
+429.34 141.618 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 433.996 146.845 moveto
+439.135 137.58 lineto
+429.34 141.618 lineto
+closepath stroke
+grestore
+% 7
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+675.1 420.052 65.407 30.052 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+648.85 424.002 moveto 52.5 (species) alignedtext
+0 0 0 nodecolor
+14 /Times-Roman set_font
+636.85 406.752 moveto 76.5 (3 \(< 0.1%\)) alignedtext
+grestore
+% 6->7
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 523.933 361.433 moveto
+551.092 372.035 584.952 385.253 613.642 396.452 curveto
+stroke
+0 0 0 edgecolor
+newpath 612.361 399.709 moveto
+622.949 400.085 lineto
+614.907 393.188 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 612.361 399.709 moveto
+622.949 400.085 lineto
+614.907 393.188 lineto
+closepath stroke
+grestore
+% 12
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+675.1 342.052 65.407 30.052 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+648.1 346.002 moveto 54 (no rank) alignedtext
+0 0 0 nodecolor
+14 /Times-Roman set_font
+636.85 328.752 moveto 76.5 (4 \(< 0.1%\)) alignedtext
+grestore
+% 8->12
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 531.542 286.404 moveto
+557.287 296.453 587.684 308.319 613.781 318.506 curveto
+stroke
+0 0 0 edgecolor
+newpath 612.301 321.686 moveto
+622.89 322.062 lineto
+614.847 315.165 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 612.301 321.686 moveto
+622.89 322.062 lineto
+614.847 315.165 lineto
+closepath stroke
+grestore
+% 14
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+675.1 264.052 65.407 30.052 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+638.725 268.002 moveto 72.75 (serogroup) alignedtext
+0 0 0 nodecolor
+14 /Times-Roman set_font
+636.85 250.752 moveto 76.5 (5 \(< 0.1%\)) alignedtext
+grestore
+% 8->14
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 559.313 264.052 moveto
+572.162 264.052 585.348 264.052 597.993 264.052 curveto
+stroke
+0 0 0 edgecolor
+newpath 597.915 267.552 moveto
+607.915 264.052 lineto
+597.915 260.552 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 597.915 267.552 moveto
+607.915 264.052 lineto
+597.915 260.552 lineto
+closepath stroke
+grestore
+% 15
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+675.1 186.052 65.407 30.052 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+643.975 190.002 moveto 62.25 (serotype) alignedtext
+0 0 0 nodecolor
+14 /Times-Roman set_font
+636.85 172.752 moveto 76.5 (1 \(< 0.1%\)) alignedtext
+grestore
+% 8->15
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 531.542 241.7 moveto
+557.287 231.651 587.684 219.785 613.781 209.598 curveto
+stroke
+0 0 0 edgecolor
+newpath 614.847 212.939 moveto
+622.89 206.042 lineto
+612.301 206.418 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 614.847 212.939 moveto
+622.89 206.042 lineto
+612.301 206.418 lineto
+closepath stroke
+grestore
+% 16
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+675.1 108.052 66.468 30.052 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+654.1 112.002 moveto 42 (strain) alignedtext
+0 0 0 nodecolor
+14 /Times-Roman set_font
+636.1 94.752 moveto 78 (354 \(0.9%\)) alignedtext
+grestore
+% 8->16
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 503.675 235.711 moveto
+530.069 210.944 570.432 174.721 608.632 147.052 curveto
+613.202 143.742 618.067 140.451 623.001 137.267 curveto
+stroke
+0 0 0 edgecolor
+newpath 624.625 140.38 moveto
+631.235 132.1 lineto
+620.904 134.451 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 624.625 140.38 moveto
+631.235 132.1 lineto
+620.904 134.451 lineto
+closepath stroke
+grestore
+% 13
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+842.975 342.052 65.407 30.052 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+821.975 346.002 moveto 42 (strain) alignedtext
+0 0 0 nodecolor
+14 /Times-Roman set_font
+804.725 328.752 moveto 76.5 (2 \(< 0.1%\)) alignedtext
+grestore
+% 12->13
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 740.706 342.052 moveto
+748.962 342.052 757.472 342.052 765.888 342.052 curveto
+stroke
+0 0 0 edgecolor
+newpath 765.758 345.552 moveto
+775.758 342.052 lineto
+765.758 338.552 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 765.758 345.552 moveto
+775.758 342.052 lineto
+765.758 338.552 lineto
+closepath stroke
+grestore
+% 10
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+675.1 30.052 66.468 30.052 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+648.85 34.002 moveto 52.5 (species) alignedtext
+0 0 0 nodecolor
+14 /Times-Roman set_font
+636.1 16.752 moveto 78 (343 \(0.8%\)) alignedtext
+grestore
+% 9->10
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 535.32 84.226 moveto
+560.014 74.586 588.462 63.481 613.147 53.845 curveto
+stroke
+0 0 0 edgecolor
+newpath 614.382 57.121 moveto
+622.425 50.224 lineto
+611.837 50.6 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 614.382 57.121 moveto
+622.425 50.224 lineto
+611.837 50.6 lineto
+closepath stroke
+grestore
+% 11
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+842.975 30.052 65.407 30.052 ellipse_path stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+821.975 34.002 moveto 42 (strain) alignedtext
+0 0 0 nodecolor
+14 /Times-Roman set_font
+804.725 16.752 moveto 76.5 (1 \(< 0.1%\)) alignedtext
+grestore
+% 10->11
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 741.658 30.052 moveto
+749.598 30.052 757.76 30.052 765.836 30.052 curveto
+stroke
+0 0 0 edgecolor
+newpath 765.651 33.552 moveto
+775.651 30.052 lineto
+765.65 26.552 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 765.651 33.552 moveto
+775.651 30.052 lineto
+765.65 26.552 lineto
+closepath stroke
+grestore
+endpage
+showpage
+grestore
+%%PageTrailer
+%%EndPage: 1
+%%Trailer
+%%Pages: 1
+%%BoundingBox: 36 36 952 806
+end
+restore
+%%EOF

@@ -1,0 +1,14 @@
+digraph g {
+	rankdir=LR
+	1 [label="species\n13776 (89.4%)"]
+	2 [label="serogroup\n1006 (6.5%)"]
+	3 [label="no rank\n147 (1.0%)"]
+	4 [label="strain\n95 (0.6%)"]
+	5 [label="strain\n99 (0.6%)"]
+	6 [label="strain\n281 (1.8%)"]
+	1 -> 2
+	2 -> 3
+	3 -> 4
+	2 -> 5
+	1 -> 6
+}

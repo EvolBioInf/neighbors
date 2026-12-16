@@ -1,0 +1,50 @@
+digraph g {
+	rankdir=LR
+	1 [label="genus\n0 (< 0.1%)"]
+	2 [label="no rank\n0 (< 0.1%)"]
+	3 [label="species\n886 (2.2%)"]
+	4 [label="species\n20419 (49.6%)"]
+	17 [label="no rank\n0 (< 0.1%)"]
+	18 [label="strain\n7 (< 0.1%)"]
+	19 [label="serogroup\n1006 (2.4%)"]
+	20 [label="no rank\n147 (0.4%)"]
+	21 [label="strain\n95 (0.2%)"]
+	22 [label="strain\n99 (0.2%)"]
+	23 [label="strain\n455 (1.1%)"]
+	24 [label="subspecies\n15 (< 0.1%)"]
+	5 [label="species group\n0 (< 0.1%)"]
+	6 [label="no rank\n0 (< 0.1%)"]
+	7 [label="species\n3 (< 0.1%)"]
+	8 [label="species\n17287 (42.0%)"]
+	12 [label="no rank\n4 (< 0.1%)"]
+	13 [label="strain\n2 (< 0.1%)"]
+	14 [label="serogroup\n5 (< 0.1%)"]
+	15 [label="serotype\n1 (< 0.1%)"]
+	16 [label="strain\n354 (0.9%)"]
+	9 [label="species subgroup\n0 (< 0.1%)"]
+	10 [label="species\n343 (0.8%)"]
+	11 [label="strain\n1 (< 0.1%)"]
+	1 -> 2
+	2 -> 3
+	1 -> 4
+	4 -> 17
+	17 -> 18
+	4 -> 19
+	19 -> 20
+	20 -> 21
+	19 -> 22
+	4 -> 23
+	4 -> 24
+	1 -> 5
+	5 -> 6
+	6 -> 7
+	5 -> 8
+	8 -> 12
+	12 -> 13
+	8 -> 14
+	8 -> 15
+	8 -> 16
+	5 -> 9
+	9 -> 10
+	10 -> 11
+}

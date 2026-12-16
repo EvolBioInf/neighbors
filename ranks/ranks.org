@@ -1,23 +1,41 @@
 #+begin_export latex
 \section*{Introduction}
-Bacteria whose genomes have an average nucleotide identity, ANI, of 96
-or greater are commonly classified as belonging to the same
+Bacteria whose genomes have an average nucleotide identity, ANI, of
+96\,\% or greater are commonly classified as belonging to the same
 species~\cite{ciu18:usi}. In contrast to this clear-cut criterion for
 species-rank classification, there is little consensus on how to
 classify bacteria below the species rank. As a result, most bacterial
 genomes stored in Genbank are classified only at the species
-level. For example, on 26$^{\mbox{th}}$ May 2026 there were 401,772 genomes of
-\emph{Escherichia coli} in Genbank. Figure~\ref{fig:ranks} shows their
+level. For example, on 17th June 2026 there were 15,404 genomes of
+\emph{Vibrio choerae} in Genbank. Figure~\ref{fig:ranks1} shows their
 distribution among the various ranks at or below ``species''. The vast
-majority of genomes, 97.7\,\%, are classified at the species rank,
-leaving a mere 2.3\,\% for the remaining ranks.
+majority of the 15,404 genomes, 14,745 or 90.1\,\%, are classified at
+the species rank, leaving only 9.9\,\% for the remaining ranks.
 
 \begin{figure}
   \begin{center}
-    \resizebox{\textwidth}{!}{\includegraphics{../ranks/ranks}}
+    \scalebox{0.3}{\includegraphics{../ranks/ranks1}}
   \end{center}
   \caption{The distribution of genomes among the taxonomic ranks of
-    \emph{E. coli}.}\label{fig:ranks}
+    the species \emph{Vibrio cholerae}.}\label{fig:ranks1}
+\end{figure}
+
+Ranks trees may need some getting used to. For example,
+Figure~\ref{fig:ranks2} shows the ranks tree of the genus
+\emph{Vibrio}, which contains \emph{Vibrio cholerae}. Readers might
+wonder why the root node ``species'' with 14,745 genomes in
+Figure~\ref{fig:ranks1} does appear as a subtree in
+Figure~\ref{fig:ranks2}, where the top species node has 21,769
+genomes. The reason for this is that the genus \emph{Vibrio} contains
+many species, which all contribute to its ranks tree, while the ranks
+tree for \emph{V. cholerae} is calculated from that single species.
+
+\begin{figure}
+  \begin{center}
+    \scalebox{0.3}{\includegraphics{../ranks/ranks2}}
+  \end{center}
+  \caption{The distribution of genomes among the taxonomic ranks of
+    the genus \emph{Vibrio}.}\label{fig:ranks2}
 \end{figure}
 
 The program \ty{ranks} is a tool for exploring the distribution of
@@ -26,9 +44,9 @@ Neighbors database, and calculates the nested ranks found in the
 taxonomy rooted on the incoming taxon-ID, the ``ranks tree''. By
 default, the ranks tree is output in dot notation, which can be
 rendered with the program \ty{dot} to give, for example,
-Figure~\ref{fig:ranks}.
+Figure~\ref{fig:ranks1}.
 
-Instead of a tree, \ty{ranks} can also generate a tabular output
+Instead of a tree, \ty{ranks} can also generate tabular output
 (\ty{-t}) to give Table~\ref{tab:ranks}. The table consists of four
 columns, rank path, genome count, genome percent, and genomes. The
 path elements are delimited by colons, the genomes by blanks. Since
@@ -38,7 +56,7 @@ of Table~\ref{tab:ranks}, and the genomes are listed by using \ty{-l}.
 
 \begin{table}
   \caption{The distribution of genomes among the taxonomic ranks of
-    \emph{E. coli} calculated with \ty{ranks}.}\label{tab:ranks}
+    \emph{V. cholerae} shown as a table.}\label{tab:ranks}
   \begin{center}
     \begin{tabular}{lrrl}
       \hline
@@ -48,21 +66,22 @@ of Table~\ref{tab:ranks}, and the genomes are listed by using \ty{-l}.
     \end{center}
 \end{table}
 
-By default, \ty{ranks} looks up the genomes underlying its output, and
-the user can restrict that lookup to genomes of a particular assembly
-level (\ty{-L}). However, genomes are often filtered by criteria
-beyond assembly level, and such custom genome lists can also be read
-by \ty{ranks} (\ty{-g}).
+By default, \ty{ranks} looks up all genomes underlying its output, but
+the user can restrict that to genomes of a particular assembly level
+(\ty{-L}). There are four assembly levels, complete, chromosome,
+scaffold, and contig, in that order of quality. However, genomes are
+often filtered by criteria beyond assembly level, resulting in custom
+genome lists, which can also be read by \ty{ranks} (\ty{-g}).
 
 \section*{Implementation}
 The central idea of \ty{ranks} is that we distribute a set of genomes
 on a tree of the taxonomic ranks they belong to. So we need a list of
 genomes and a data structure for constructing their ranks tree. The
-list of genomes is the first thing we declare in the main
-function of our outline of \ty{ranks}, while we deal with the nodes
-when we are ready to construct the tree. The outline also has hooks
-for imports, variables, types, functions, and the remaining logic of
-the main function.  \bpr{ranks}{pr:ran}
+list of genomes is the first thing we declare in the main function of
+our outline of \ty{ranks}, while we design the nodes when we are ready
+to construct the tree. The outline of \ty{ranks} also has hooks for
+imports, variables, types, functions, and the remaining logic of the
+main function.  \bpr{ranks}{pr:ran}
 #+end_export
 #+begin_src go <<ranks.go>>=
   package main
@@ -117,10 +136,11 @@ We import \ty{clio}.
   "github.com/evolbioinf/clio"
 #+end_src
 #+begin_export latex
-Apart from the version (\ty{-v}), we declare four options, list genomes
-(\ty{-l}), pick assembly level (\ty{-L}), print tabular output (\ty{-t}), read
-genome accessions from file (\ty{-g}), execute remotely (\ty{-r}) and specify
-a remote database (\ty{-D}). The list option implies textual output.
+Apart from the version (\ty{-v}), we declare four options, list
+genomes (\ty{-l}), pick assembly level (\ty{-L}), print tabular output
+(\ty{-t}), read genome accessions from file (\ty{-g}), execute
+remotely (\ty{-r}), and specify a remote database (\ty{-D}). The list
+option implies tabular output.
 #+end_export
 #+begin_src go <<Declare options, Pr. \ref{pr:ran}>>=
   optV := flag.Bool("v", false, "version")
@@ -140,10 +160,9 @@ We import \ty{flag}.
   "flag"
 #+end_src
 #+begin_export latex
-We parse the options. At this point we expect two more arguments on
-the command line, the root of the ranks tree and the Neighbors
-database. However, before we get these, we check whether the user
-asked for the version, as printing the version terminates the program.
+At this point we expect two more arguments on the command line, the
+root of the ranks tree and the Neighbors database. However, before we
+get these, we check whether
 #+end_export
 #+begin_src go <<Parse options, Pr. \ref{pr:ran}>>=
   flag.Parse()
@@ -495,7 +514,7 @@ single string that we print.
   fmt.Fprintf(w, "\t%s", gs)
 #+end_src
 #+begin_export latex
-Like any tree, the ranks tree shown in Figure~\ref{fig:ranks} consists
+Like any tree, the ranks tree shown in Figure~\ref{fig:ranks1} consists
 of nodes and edges. We describe the nodes in a dedicated type that
 implies the edges. The type \ty{Node} is a struct that holds an
 identifier, a genome count, a genome percent, a label, a parent, and
@@ -627,7 +646,7 @@ Inside \ty{printNode} we print the current node and its children.
   }
 #+end_src
 #+begin_export latex
-We print the current node like the nodes in Figure~\ref{fig:ranks}.
+We print the current node like the nodes in Figure~\ref{fig:ranks1}.
 #+end_export
 #+begin_src go <<Print node, Pr. \ref{pr:ran}>>=
   fmt.Printf("\t%d [label=\"%s\\n%d (",
